@@ -1,0 +1,12 @@
+{
+    "c2dictionary": true,
+    "data": {
+        "TEMPLATE TYPE": "QUANTITY",
+        "common": 7,
+        "easy": 6,
+        "test": 9,
+        "endless": 23,
+        "endless_vertical": 7,
+        "endless_horizontal": 23
+    }
+}
